@@ -1,0 +1,32 @@
+[build]
+publish = "public"
+
+# Replace YOUR-BACKEND-URL with your deployed Flask backend URL.
+[[redirects]]
+from = "/auth/*"
+to = "https://YOUR-BACKEND-URL/auth/:splat"
+status = 200
+force = true
+
+[[redirects]]
+from = "/courses/*"
+to = "https://YOUR-BACKEND-URL/courses/:splat"
+status = 200
+force = true
+
+[[redirects]]
+from = "/enrollment/*"
+to = "https://YOUR-BACKEND-URL/enrollment/:splat"
+status = 200
+force = true
+
+[[redirects]]
+from = "/stats/*"
+to = "https://YOUR-BACKEND-URL/stats/:splat"
+status = 200
+force = true
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

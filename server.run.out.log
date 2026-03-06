@@ -1,0 +1,21 @@
+==================================================
+Student Course Registration System
+Server running on http://localhost:5000
+==================================================
+
+Default Admin Login:
+  Email: admin@example.com
+  Password: admin123
+
+API Endpoints:
+  - POST /auth/login
+  - POST /auth/register
+  - POST /auth/logout
+  - GET  /auth/me
+  - GET  /courses/list
+  - POST /enrollment/enroll
+  - POST /enrollment/drop
+  - GET  /enrollment/my
+==================================================
+ * Serving Flask app 'app'
+ * Debug mode: on
